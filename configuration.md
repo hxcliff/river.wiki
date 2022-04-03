@@ -77,4 +77,5 @@ url = "oracle://test_username:test_password@127.0.0.1:3306/test_db"
 table = "test"
 columns = [ "id", "name" ] # 不指定默认全部字段
 fixnul = true # 修复 0x00
+fast_binary = true # 使用 binary 传输数据速度最快，但是仅支持字符串类型
 ```
