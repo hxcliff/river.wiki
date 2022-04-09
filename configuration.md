@@ -60,7 +60,6 @@ parallel = 10240 # 数据组装的并行度
 url = "mysql://test_username:test_password@127.0.0.1:3306/test_db"
 table = "test"
 columns = [ "id", "name" ] # 不指定默认全部字段
-batch = 10240 # 单次 statement 插入的数据量
 ```
 
 `to.oracle`
