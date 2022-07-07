@@ -21,6 +21,14 @@ columns = [ "id", "name" ] # 提取指定 key，必要
 parallel = 10240 # 解析 json，提取 value 行为的并行度
 ```
 
+`from.mongodb`
+```toml
+url = "mongodb://test_username:test_password@127.0.0.1/data"
+collection = "aa"
+parallel = 10240 # 类型转换行为的并行度，默认 1
+batch = 10240 # 单次 statement 获取的数据量，默认 10000
+```
+
 `from.mysql`
 ```toml
 url = "mysql://test_username:test_password@127.0.0.1:3306/test_db"
